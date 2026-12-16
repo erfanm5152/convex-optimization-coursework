@@ -11,7 +11,11 @@ Four theoretical and numerical assignments in convex optimization. Graduate cour
 
 Each submission page explains the problem, implementation, data, execution path and evidence. Report excerpts and saved notebook outputs come from the original coursework. To reproduce a result, use the inputs and dependencies listed on its submission page.
 
+## How to read the experiments
+
+The [conjugate-gradient check](hw-02/README.md#an-independent-convergence-check) includes a fresh residual trace on two controlled systems. Use [Homework 4](hw-04/) for model selection and regularization. Each assignment links its original report and notebook.
+
 ## Dataset links
 
-- [Exercise 02 data and access notes](hw-02/#data-access)
-- [Exercise 04 data and access notes](hw-04/#data-access)
+- [Exercise 02 data and access notes](hw-02/README.md#data-access)
+- [Exercise 04 data and access notes](hw-04/README.md#data-access)

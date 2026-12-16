@@ -39,6 +39,12 @@ Objective surface from the gradient method comparison · archived submission, pa
 
 The submitted conjugate-gradient function recovered the known solution of a 2×2 positive-definite system and a 4×4 Hilbert system in a local numerical check. The residual norm was below 1e-9 in both examples. The right-hand sides were generated from known solutions.
 
+### An independent convergence check
+
+![Log-scale plot of conjugate-gradient residuals for tridiagonal and Hilbert systems](conjugate-gradient-residuals.png)
+
+This check reruns the [submitted conjugate-gradient function](notebook.ipynb) from zero for each iteration budget. Both matrices are 8 × 8, the right-hand side is all ones and the stopping tolerance is 10⁻¹². The plotted norm is recomputed as ‖Ax − b‖₂ from the returned iterate. The tridiagonal system converges quickly in this example. The Hilbert system's residual is less regular near the bottom of the plot because the system is ill-conditioned in floating-point arithmetic. The submitted comparison above uses larger systems.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
