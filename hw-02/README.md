@@ -29,6 +29,10 @@ Recorded trace from the trust-region work · archived submission, page 11.
 
 Objective surface from the gradient method comparison · archived submission, page 4.
 
+### Replayed numerical example
+
+The submitted conjugate-gradient function recovered the known solution of a 2×2 positive-definite system and a 4×4 Hilbert system in a local numerical check. The residual norm was below 1e-9 in both examples. The right-hand sides were generated from known solutions.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
