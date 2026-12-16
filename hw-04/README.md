@@ -21,6 +21,8 @@ flowchart LR
 
 The ADMM runs alternate the regression update, a sparse or consensus update, and the multiplier update. Compare RMSE on matching data splits and read the duality-gap curves from the separate barrier experiment as a stopping and convergence diagnostic.
 
+![Illustration of the three repeating ADMM updates](admm-updates.png)
+
 ## Results and examples
 
 Use the RMSE comparison for the regression experiment and read the duality-gap curves as the barrier parameter changes.

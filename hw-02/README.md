@@ -21,6 +21,8 @@ flowchart LR
 
 The notebook uses three contexts for optimization. In the image-model section, the custom gradient optimizer updates learned parameters. In the linear-algebra section, conjugate gradient reduces the residual of positive-definite systems. On Rosenbrock, Dogleg uses steepest-descent and Newton directions to propose a step within the trust radius. These experiments have different convergence indicators.
 
+![Illustrative Dogleg choices relative to the trust region](dogleg-method.png)
+
 ## Results and examples
 
 The plots show progress across iterations. The condition of the matrix and the quality of the local quadratic model affect convergence.
