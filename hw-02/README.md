@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+The notebook uses three contexts for optimization. In the image-model section, the custom gradient optimizer updates learned parameters. In the linear-algebra section, conjugate gradient reduces the residual of positive-definite systems. On Rosenbrock, Dogleg uses steepest-descent and Newton directions to propose a step within the trust radius. These experiments have different convergence indicators.
+
 ## Results and examples
 
 The plots show progress across iterations. The condition of the matrix and the quality of the local quadratic model affect convergence.
@@ -38,6 +42,10 @@ The submitted conjugate-gradient function recovered the known solution of a 2×2
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
 NumPy, PyTorch, matplotlib. Matrices and objectives are generated in the notebook.
+
+## Data access
+
+The image-classification section downloads [CIFAR-10](https://cave.cs.toronto.edu/kriz/cifar.html) with torchvision. The linear systems and Rosenbrock objective are generated in the notebook.
 
 ## Submitted artifacts
 

@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+For the game, the primal and dual formulations optimize expected payoffs from opposite sides of the same payoff matrix. In the classifier, the fitted boundary trades margin separation against slack. The cable example makes a different trade-off between route geometry and constraints from the building measurements.
+
 ## Results and examples
 
 Compare the two optimal game values, and check the separation and margin geometry in the plots.

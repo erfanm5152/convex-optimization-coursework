@@ -10,3 +10,8 @@ Four theoretical and numerical assignments in convex optimization. Graduate cour
 | [Sparse regression and interior-point optimization](hw-04/) | Fit sparse models and solve constrained quadratic problems with a barrier method. |
 
 Each submission page explains the problem, implementation, data, execution path and evidence. Report excerpts and saved notebook outputs come from the original coursework. To reproduce a result, use the inputs and dependencies listed on its submission page.
+
+## Dataset links
+
+- [Exercise 02 data and access notes](hw-02/#data-access)
+- [Exercise 04 data and access notes](hw-04/#data-access)

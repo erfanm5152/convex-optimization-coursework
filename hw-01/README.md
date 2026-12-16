@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+The network example represents the source and sink as fixed supplies and demands. At intermediate vertices, the net flow balances locally. The optimization objective then chooses a feasible route by minimizing the weighted total flow. For the DCP questions, check that the reformulated expression retains the original domain before comparing solver outputs.
+
 ## Results and examples
 
 Read the solver status and objective together. A reformulated constraint must preserve the original feasible set, including domain bounds.
